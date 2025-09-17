@@ -1,0 +1,3 @@
+[submodule "MyClassWork/staking-foundry/lib/forge-std"]
+	path = MyClassWork/staking-foundry/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
